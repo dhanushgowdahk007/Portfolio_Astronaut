@@ -84,7 +84,7 @@ export const myProjects = [
       "Designed responsive UI components with Tailwind CSS for an enhanced UX.",
       "Integrated SQLite for efficient client-side database storage.",
     ],
-    href: "",
+    href: "https://www.youtube.com/watch?v=S9UQItTpwUQ&list=WL&index=8&t=922s",
     logo: "",
     image: "/assets/projects/blazor-app.jpg",
     tags: [
@@ -231,13 +231,18 @@ export const mySocials = [
   },
   {
     name: "Linkedin",
-    href: "https://www.linkedin.com/in/ali-sanati/",
+    href: "https://www.linkedin.com/in/dhanush-gowda-h-k-1a7341353/",
     icon: "/assets/socials/linkedIn.svg",
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/ali.sanatidev/reels/",
+    href: "https://www.instagram.com/dhanushgowda_0413?igsh=bmF3N2Vld3pweGR4",
     icon: "/assets/socials/instagram.svg",
+  },
+  {
+    name: "X",
+    href: "https://x.com/_gowda_dhanush",
+    icon: "/assets/socials/X.png",
   },
 ];
 
